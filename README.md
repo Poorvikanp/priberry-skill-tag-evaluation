@@ -26,6 +26,4 @@ Expected-skill miss rate 55/227 = 24.2%; required miss rate 25/177 = 14.1%;
 nice-to-have miss rate 30/50 = 60.0%. There are 28 wrong tags and 18
 synonym-normalized tags. Only 4 of 50 JDs have neither a wrong nor a missing tag.
 
-## AI-use disclosure
-Claude was used to design the check, write the code, generate rule-based labels
-and draft the write-up. The evaluator reviewed the methodology and calculations.
+
